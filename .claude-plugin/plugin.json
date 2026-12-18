@@ -3,7 +3,7 @@
   "name": "origami",
   "description": "Search and analyze 29M+ French companies: SIRENE/RNE registry, dirigeants, annual accounts, BODACC, marques, AMF filings and PEP checks via the Origami MCP server.",
   "icon": "./assets/logo_origami.svg",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "author": {
     "name": "Origami",
     "url": "https://origami-entreprises.fr"

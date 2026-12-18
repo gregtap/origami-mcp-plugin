@@ -46,29 +46,15 @@ The MCP is public but authenticated per key. Create a free-tier key:
    (<https://origami-entreprises.fr/account/api-keys/new/>)
 3. Copy the `ori_mcp_…` secret. It is shown only once.
 
-### 2. Install the plugin
+### 2. Add the plugin
 
-```text
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install origami@claude-community
-```
+Add **Origami** from the Claude Code plugin directory, following
+[Claude Code's plugin documentation](https://code.claude.com/docs/en/plugins).
 
 When the plugin is enabled, Claude Code asks for your Origami API key. Paste the
-`ori_mcp_…` secret. It goes into your OS keychain (never into `settings.json`)
-and travels only as the `Authorization` header to the MCP endpoint. There is no
-`mcp-remote` bridge to install and no environment variable to edit.
-
-<details>
-<summary>Run it locally from a checkout (before it's published)</summary>
-
-```bash
-git clone https://github.com/gregtap/origami-mcp-plugin
-claude --plugin-dir ./origami-mcp-plugin
-```
-
-Claude Code asks for the key on first load.
-
-</details>
+`ori_mcp_…` secret. Claude Code keeps it in your OS keychain and sends it only
+as the `Authorization` header to the MCP endpoint. No bridge or environment
+variable is needed.
 
 ## Tools
 
